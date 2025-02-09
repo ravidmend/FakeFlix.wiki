@@ -2,14 +2,44 @@ To start the Web server and android App, follow the README page.
 
 Navigate To localhost:X/ In Your Web Broweser After You Run The Docker Compose
 
+Click on register:
+
 ![411313166-cf348963-8728-4682-a254-f0b3ee43d30b](https://github.com/user-attachments/assets/282876a2-4969-434f-821a-289e14ebd374)
 
 Register A New User In The Web Server:
+
+Fill the needed fields:
 
 ![2_register](https://github.com/user-attachments/assets/eb054c36-cc13-402c-946c-3cf916022d85)
 
 After you enter the home page, you need to open MongoDB and switch the user you logined as to Admin:
 
-Change IsAdmin field to true:
+Change isAdmin field to true:
 
 ![image](https://github.com/user-attachments/assets/19510e7a-3ff1-4db4-b4f1-55851ab51290)
+
+Refresh your page. And than click on Admin in the top menu:
+
+![image](https://github.com/user-attachments/assets/a93f44a2-c55e-445c-9946-0c36343391ae)
+
+Put the name and the description of the new category, and click Add category:
+
+![3_admin_add_category](https://github.com/user-attachments/assets/dc897e74-5c38-46af-baa7-1fa4277fc6b5)
+
+Put all the fields to create a movie, and choose a thumbnail and video by clicking on Browse, this will open your file Explorer:
+
+You will be needed to choose first a image, and than a video.
+
+![image](https://github.com/user-attachments/assets/e4a8e43e-fb4e-47c7-9fbc-e6fc0bfa817b)
+
+Click on Add Movie:
+
+![4_admin_add_movie](https://github.com/user-attachments/assets/36c64b08-5f11-493f-92dd-f9c069535921)
+
+
+
+![5_admin_edit_movie](https://github.com/user-attachments/assets/21de4974-03c4-403d-9b2a-d54b5b1e2ab6)
+![6_homepage_for_admin](https://github.com/user-attachments/assets/dd3bd9ef-56c8-4201-99cf-68172d6d5a3f)
+![7_home_with_movies](https://github.com/user-attachments/assets/b75e2fd4-1530-4bdc-8064-0ccf36b9cc06)
+![8_showing_category](https://github.com/user-attachments/assets/a47c13a3-48ef-41e3-b4c5-6093a7c3ced2)
+
