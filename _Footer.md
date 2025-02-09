@@ -1,1 +1,0 @@
-To run the web server go to the README
