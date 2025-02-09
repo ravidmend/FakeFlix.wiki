@@ -36,10 +36,17 @@ Click on Add Movie:
 
 ![4_admin_add_movie](https://github.com/user-attachments/assets/36c64b08-5f11-493f-92dd-f9c069535921)
 
-If you want to edit a movie, you will need first to get its id from mongo, and than search the movie.
+If you want to edit a movie, you will need first to get its id from MongoDB, and than search the movie.
+
+After you click on Search, if the movie id was correct, this will open up:
 
 ![5_admin_edit_movie](https://github.com/user-attachments/assets/21de4974-03c4-403d-9b2a-d54b5b1e2ab6)
+
+Returning to the homepage, you will see a top movie that is automaticly played:
+
 ![6_homepage_for_admin](https://github.com/user-attachments/assets/dd3bd9ef-56c8-4201-99cf-68172d6d5a3f)
+
+
 ![7_home_with_movies](https://github.com/user-attachments/assets/b75e2fd4-1530-4bdc-8064-0ccf36b9cc06)
 ![8_showing_category](https://github.com/user-attachments/assets/a47c13a3-48ef-41e3-b4c5-6093a7c3ced2)
 
