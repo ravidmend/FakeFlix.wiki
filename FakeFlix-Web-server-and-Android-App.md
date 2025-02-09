@@ -34,6 +34,8 @@ You will be needed to choose first a image, and than a video.
 
 Click on Add Movie:
 
+Put in notice to write a numeric length , in minutes ( This also aplies to the android app)
+
 ![4_admin_add_movie](https://github.com/user-attachments/assets/36c64b08-5f11-493f-92dd-f9c069535921)
 
 If you want to edit a movie, you will need first to get its id from MongoDB, and than search the movie.
@@ -98,3 +100,56 @@ If we enter a movie description page, we will be able to see the recommendations
 
 
 Now showing the android app flow:
+
+Login in as the admin user:
+
+![image](https://github.com/user-attachments/assets/6439ce39-ef0c-4f61-ab00-33ff2da2ff0f)
+
+(put in notice i changed the movies from the web)
+
+The home page will open up:
+
+![image](https://github.com/user-attachments/assets/5b9d8e03-1eab-4be8-a27a-2015bb3bc2a5)
+
+If you click on the top left menu button , a menu will open up:
+
+![image](https://github.com/user-attachments/assets/8a8fae52-378f-4d2c-af4f-e3fa5492ef90)
+
+Opening the admin page:
+
+![image](https://github.com/user-attachments/assets/ee56f43c-8ba5-4634-b76e-ae48130f8cc2)
+
+After clicking on Add Movie, you will need to put in the details , and to choose a thumbnail and video from your gallery 
+If you are running a emulator, you will not be able to create a movie in the android app.
+
+![image](https://github.com/user-attachments/assets/a6264491-286a-46a3-afcc-0809905861fa)
+
+Clickin on add category and puting the required fields, will update the list of categories:
+
+![image](https://github.com/user-attachments/assets/478ecb8e-1119-4c9e-b8f2-d243b4064b85)
+
+You will also be able to search for a movie using movie id from mongo
+
+Put the id on the bottom search tool:
+
+If the id is correct, this will show up:
+
+![image](https://github.com/user-attachments/assets/281e3257-c5ed-4559-ad6d-42d49551fc80)
+
+You can also change the theme of the application using the Toggle theme button in the side menu
+
+![image](https://github.com/user-attachments/assets/fdb5fb9f-0aaf-4467-9ec7-2667fa6b055e)
+
+You can also search for movies by categgoies:
+
+Put in notice : Only categories with at least one valid movie will show up
+
+![image](https://github.com/user-attachments/assets/bdf620ad-faea-47ed-a381-9ca5ddc8c9cc)
+
+If you click on Play button in the top movie, the movie description page will open up:
+
+The same will happen if you click on a movie from the bottom lists.
+
+![image](https://github.com/user-attachments/assets/ffca31ea-a4bb-4664-9c8a-a14d2df73241)
+
+If you click on watch now, the movie will be played.
