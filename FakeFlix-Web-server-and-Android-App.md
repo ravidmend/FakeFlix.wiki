@@ -96,3 +96,5 @@ If we enter a movie description page, we will be able to see the recommendations
 
 ![15_getting_recommendations](https://github.com/user-attachments/assets/5fa2c8cb-1af1-4468-a042-5b19c3d49ff4)
 
+
+Now showing the android app flow:
