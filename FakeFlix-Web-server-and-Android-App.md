@@ -8,7 +8,7 @@ Click on register:
 
 Register A New User In The Web Server:
 
-Fill the needed fields:
+Fill the needed fields: ( two things : 1. put @gmail.com in the gmail field 2. the password should be at least 8 character long)
 
 ![2_register](https://github.com/user-attachments/assets/eb054c36-cc13-402c-946c-3cf916022d85)
 
@@ -128,7 +128,7 @@ Clickin on add category and puting the required fields, will update the list of 
 
 ![image](https://github.com/user-attachments/assets/478ecb8e-1119-4c9e-b8f2-d243b4064b85)
 
-You will also be able to search for a movie using movie id from mongo
+You will also be able to search for a movie using movie id from MongoDB
 
 Put the id on the bottom search tool:
 
@@ -152,4 +152,35 @@ The same will happen if you click on a movie from the bottom lists.
 
 ![image](https://github.com/user-attachments/assets/ffca31ea-a4bb-4664-9c8a-a14d2df73241)
 
-If you click on watch now, the movie will be played.
+If you click on watch now, the movie will be played:
+
+![image](https://github.com/user-attachments/assets/0dbd23cf-7141-4ed7-a33b-044528a2e83b)
+
+
+Clicking on the search icon on the top right, will open up the search activity:
+
+![image](https://github.com/user-attachments/assets/3b174416-375b-4f87-91fe-db2b5a640d67)
+
+Clicking on the movie that pop ups will move you to the movie description activity, and from there you will be able to watch the movie by clicking Watch Now.
+
+Now, lets register with a different user:
+
+Click on log out in the side menu, and than click on Get Started:
+
+Fill the required fields ( two things : 1. put @gmail.com in the gmail field 2. the password should be at least 8 character long)
+
+![image](https://github.com/user-attachments/assets/48847aeb-95b8-4c18-ae36-0baf18e60cc7)
+
+Dont forget to relode the page by scrolling up.
+
+![image](https://github.com/user-attachments/assets/fccd0f65-e7a8-4265-81b7-bd69d5c46200)
+
+Now we watch the movie that the new user wants to watch with the old user
+
+![image](https://github.com/user-attachments/assets/208c530f-4eb8-43c0-8b96-647ee27b5eb3)
+
+And some more movies...
+
+Now we see the recommendation system at work, when in the move description activity , click on Find Similar Movies:
+
+
