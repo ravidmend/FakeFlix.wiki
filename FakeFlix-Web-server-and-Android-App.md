@@ -36,7 +36,7 @@ Click on Add Movie:
 
 ![4_admin_add_movie](https://github.com/user-attachments/assets/36c64b08-5f11-493f-92dd-f9c069535921)
 
-
+If you want to edit a movie, you will need first to get its id from mongo, and than search the movie.
 
 ![5_admin_edit_movie](https://github.com/user-attachments/assets/21de4974-03c4-403d-9b2a-d54b5b1e2ab6)
 ![6_homepage_for_admin](https://github.com/user-attachments/assets/dd3bd9ef-56c8-4201-99cf-68172d6d5a3f)
