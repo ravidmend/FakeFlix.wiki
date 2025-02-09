@@ -60,3 +60,15 @@ And, you can search movies by categories using the top menu button Watch By Cate
 
 ![8_showing_category](https://github.com/user-attachments/assets/a47c13a3-48ef-41e3-b4c5-6093a7c3ced2)
 
+You can also change the theme of the application using the Dark/Light button in the top menu:
+
+![9_light_mode](https://github.com/user-attachments/assets/df2e08ba-1e36-471d-915f-7b8c1ddc8b84)
+
+
+![10_watching_movie](https://github.com/user-attachments/assets/51998d6a-742c-450d-a430-373aae9b1a29)
+![11_search](https://github.com/user-attachments/assets/17209725-cd2c-4c7a-b24d-f3be6350d4bf)
+![12_search_dark](https://github.com/user-attachments/assets/95d57ed4-4e7f-4388-8376-40782b9eb580)
+![13_login](https://github.com/user-attachments/assets/e555ab9b-db80-4926-bb0b-32b550327a8f)
+![14_not_admin](https://github.com/user-attachments/assets/d4d34806-6dc4-44c9-885f-fab91e22be77)
+![15_getting_recommendations](https://github.com/user-attachments/assets/5fa2c8cb-1af1-4468-a042-5b19c3d49ff4)
+
