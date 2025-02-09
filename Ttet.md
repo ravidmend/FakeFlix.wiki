@@ -91,6 +91,16 @@ http://localhost:X/
 
 ---
 
+### **Login In And Recommendation System**
+- Log Out and than click on log in
+
+![13_login](https://github.com/user-attachments/assets/e555ab9b-db80-4926-bb0b-32b550327a8f)
+
+- When trying to watch a movie you will get recommendations:
+
+![Recommendations](https://github.com/user-attachments/assets/5fa2c8cb-1af1-4468-a042-5b19c3d49ff4)
+
+
 ## 📱 **Android App Usage**
 
 ### **Login as Admin**
@@ -138,9 +148,6 @@ http://localhost:X/
 - After watching some movies, click **Find Similar Movies** to see recommendations.
 
   ![image](https://github.com/user-attachments/assets/67aea9ab-a190-4696-8261-f7e84f84e10b)
-
-
-  ![Recommendations](https://github.com/user-attachments/assets/5fa2c8cb-1af1-4468-a042-5b19c3d49ff4)
 
 ---
 
