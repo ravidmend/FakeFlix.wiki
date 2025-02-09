@@ -122,6 +122,12 @@ http://localhost:X/
 2. If correct, the movie details appear.
    ![Search Movie](https://github.com/user-attachments/assets/281e3257-c5ed-4559-ad6d-42d49551fc80)
 
+### **Adding A Movie**
+1. Click on Add Movie
+2. Put the necesery fields (Put in notice you cant create a movie in an emulator, since you need an image and a video from the gallery)
+
+![image](https://github.com/user-attachments/assets/a6264491-286a-46a3-afcc-0809905861fa)
+
 ### **Switch Themes**
 - Use the **Toggle Theme** button in the side menu.
   ![Toggle Theme](https://github.com/user-attachments/assets/fdb5fb9f-0aaf-4467-9ec7-2667fa6b055e)
