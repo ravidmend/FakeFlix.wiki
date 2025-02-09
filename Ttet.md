@@ -136,6 +136,10 @@ http://localhost:X/
 
 ### **Testing the Recommendation System**
 - After watching some movies, click **Find Similar Movies** to see recommendations.
+
+  ![image](https://github.com/user-attachments/assets/67aea9ab-a190-4696-8261-f7e84f84e10b)
+
+
   ![Recommendations](https://github.com/user-attachments/assets/5fa2c8cb-1af1-4468-a042-5b19c3d49ff4)
 
 ---
