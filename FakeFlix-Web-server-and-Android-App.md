@@ -114,7 +114,7 @@ http://localhost:X/
 
 ### **Admin Panel**
 - Click on the menu icon to access admin settings.
-  ![Admin Menu](https://github.com/user-attachments/assets/8a8fae52-378f-4d2c-af4f-e3fa5492ef90)
+  ![Admin Menu](https://github.com/user-attachments/assets/c73c1075-c7b1-4f94-8be5-d8e5b28cef49)
 - Add movies/categories similar to the web app.
 
 ### **Search by Movie ID**
